@@ -7,7 +7,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://ghstats.dev/api/langs?username=RubensMatheus-me&theme=github_dark&layout=compact"/>
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs?username=RubensMatheus-me&layout=compact&langs_count=5&theme=transparent"/>
 </div>
 
 ---
